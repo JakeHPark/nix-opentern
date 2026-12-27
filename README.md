@@ -4,15 +4,19 @@ This flake packages [Opentern](https://github.com/ahaan-shah/opentern) for
 `x86_64-linux` and `aarch64-linux`. Thanks to [weissmall](https://github.com/weissmall/opentern-flake/blob/main/flake.nix) for the original derivation.
 
 - `opentern` installs the official binaries from the latest stable GitHub release.
+- `opentern-unstable` builds the regular Opentern app from the pinned commit on
+  upstream's `main` branch. It uses the same command, launcher, workspace, and
+  saved API keys as the stable package.
 - `opentern-dev` builds **Opentern Dev** from the pinned commit on upstream's
   `main` branch. It has a separate command, app-menu entry, workspace
   (`~/.local/share/opentern-dev` by default), configuration, and saved API keys.
   It has no in-app updates. Update your flake input to get a newer Dev build.
 
-Run either package directly:
+Run a package directly:
 
 ```sh
 nix run github:JakeHPark/nix-opentern
+nix run github:JakeHPark/nix-opentern#opentern-unstable
 nix run github:JakeHPark/nix-opentern#opentern-dev
 ```
 
@@ -40,12 +44,14 @@ Add the overlay to your NixOS configuration, using the input from your flake's
 }
 ```
 
-You can install both packages in the same profile.
+Choose either `pkgs.opentern` or `pkgs.opentern-unstable` for the regular app.
+You can install `pkgs.opentern-dev` alongside either one.
 
 ## Updates
 
-GitHub Actions checks both channels every 30 minutes and commits changes to
-`release.json` and `flake.lock`. The workflow also supports manual dispatch.
+GitHub Actions checks for a new release and a new commit on `main` every
+30 minutes and commits changes to `release.json` and `flake.lock`. Unstable
+and Dev use the same commit pin. The workflow also supports manual dispatch.
 
 To refresh the pins locally:
 
