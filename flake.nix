@@ -1,5 +1,5 @@
 {
-  description = "Stable and unstable Opentern packages for Nix";
+  description = "Opentern and Opentern Dev packages for Nix";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
@@ -35,7 +35,7 @@
           };
         in
         {
-          inherit (pkgs) opentern opentern-unstable;
+          inherit (pkgs) opentern opentern-dev;
           default = pkgs.opentern;
         }
       );

@@ -29,21 +29,21 @@ jobs:
       - uses: cachix/install-nix-action@v31
         id: nix
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
-      - name: Check the latest upstream commit
-        id: unstable
+      - name: Check the latest Opentern Dev commit
+        id: dev
         if: ${{ !cancelled() && steps.nix.outcome == 'success' }}
         run: nix flake update opentern-src
       - name: Publish updated pins
-        if: ${{ !cancelled() && (steps.release.outcome == 'success' || steps.unstable.outcome == 'success') }}
+        if: ${{ !cancelled() && (steps.release.outcome == 'success' || steps.dev.outcome == 'success') }}
         env:
           RELEASE_STATUS: ${{ steps.release.outcome }}
-          UNSTABLE_STATUS: ${{ steps.unstable.outcome }}
+          DEV_STATUS: ${{ steps.dev.outcome }}
           TARGET_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           if [[ $RELEASE_STATUS == success ]]; then
             git add -- release.json
           fi
-          if [[ $UNSTABLE_STATUS == success ]]; then
+          if [[ $DEV_STATUS == success ]]; then
             git add -- flake.lock
           fi
           if git diff --cached --quiet; then

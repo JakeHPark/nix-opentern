@@ -4,13 +4,16 @@ This flake packages [Opentern](https://github.com/ahaan-shah/opentern) for
 `x86_64-linux` and `aarch64-linux`. Thanks to [weissmall](https://github.com/weissmall/opentern-flake/blob/main/flake.nix) for the original derivation.
 
 - `opentern` installs the official binaries from the latest stable GitHub release.
-- `opentern-unstable` builds from the pinned commit on upstream's `main` branch.
+- `opentern-dev` builds **Opentern Dev** from the pinned commit on upstream's
+  `main` branch. It has a separate command, app-menu entry, workspace
+  (`~/.local/share/opentern-dev` by default), configuration, and saved API keys.
+  It has no in-app updates. Update your flake input to get a newer Dev build.
 
 Run either package directly:
 
 ```sh
 nix run github:JakeHPark/nix-opentern
-nix run github:JakeHPark/nix-opentern#opentern-unstable
+nix run github:JakeHPark/nix-opentern#opentern-dev
 ```
 
 ## Nixpkgs overlay
@@ -30,12 +33,14 @@ Add the overlay to your NixOS configuration, using the input from your flake's
 ```nix
 {
   nixpkgs.overlays = [ nix-opentern.overlays.default ];
-  environment.systemPackages = [ pkgs.opentern ];
+  environment.systemPackages = [
+    pkgs.opentern
+    pkgs.opentern-dev
+  ];
 }
 ```
 
-Choose either `pkgs.opentern` or `pkgs.opentern-unstable` in a given profile
-since both provide the `opentern` command and desktop entry.
+You can install both packages in the same profile.
 
 ## Updates
 
