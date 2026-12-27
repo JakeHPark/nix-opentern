@@ -2,7 +2,7 @@
   description = "Stable, unstable, and Dev Opentern packages for Nix";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     opentern-src = {
       url = "github:ahaan-shah/opentern/main";
       flake = false;
