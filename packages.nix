@@ -72,7 +72,11 @@ let
         makeWrapper
         pkg-config
       ];
-      buildInputs = [ pkgs.dbus ] ++ guiLibraries;
+      buildInputs = [
+        pkgs.dbus
+        pkgs.sqlite
+      ]
+      ++ guiLibraries;
 
       postInstall = installDesktopFiles "packaging/linux" + installLicenses "." "opentern";
     }
