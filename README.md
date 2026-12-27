@@ -12,7 +12,7 @@ This flake packages [Opentern](https://github.com/ahaan-shah/opentern) for
   (`~/.local/share/opentern-dev` by default), configuration, and saved API keys.
   It has no in-app updates. Update your flake input to get a newer Dev build.
 
-Note that if the workspace format is updated in the latest unstable build and you revert to regular `opentern`, it won't be able to open that workspace until the next release is out. `opentern-dev` is suggested for most people, or you could make an export first (Settings → Export and import) before trying unstable.
+Note that if the workspace format is updated in the latest unstable build and you revert to regular `opentern`, it won't be able to open that workspace until the next release is out. `opentern-dev` is suggested for most people, or you could make an export first (Settings → Export and import) before trying `opentern-unstable`.
 
 Run a package directly:
 
