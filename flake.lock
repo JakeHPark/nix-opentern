@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796369363,
+        "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "opentern-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798364447,
+        "narHash": "sha256-ogsFY4dnKDeTE9SkNM7EyAAOsDbLA40mL63yKMB+PSc=",
+        "owner": "ahaan-shah",
+        "repo": "opentern",
+        "rev": "d6d241ea0f57db7832e62d9b2cce6fdc5bae26ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ahaan-shah",
+        "ref": "main",
+        "repo": "opentern",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "opentern-src": "opentern-src"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
