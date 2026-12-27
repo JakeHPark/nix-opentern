@@ -48,3 +48,8 @@ To refresh the pins locally:
 python3 scripts/update-release.py
 nix flake update opentern-src
 ```
+
+## License
+
+The flake and update tooling are licensed under the [MIT License](LICENSE).
+The packaged application and bundled dependencies are covered by their upstream licenses.
