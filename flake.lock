@@ -19,11 +19,11 @@
     "opentern-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798397246,
-        "narHash": "sha256-RTEh7gvlfYhrI1AgTAsIOxX1nuNOMwPy/7dbC9zk6KI=",
+        "lastModified": 1798405185,
+        "narHash": "sha256-uwMC0a+7wXOHMGIMnd6pmktfiUc0T7x1ktB6W9R/mJo=",
         "owner": "ahaan-shah",
         "repo": "opentern",
-        "rev": "49445d490255bc1060798eb2efecb95d8afec62b",
+        "rev": "7b0dd99cc9f5e53d7253f1bd95e526e13217258e",
         "type": "github"
       },
       "original": {
