@@ -1,7 +1,7 @@
 # Opentern for Nix
 
 This flake packages [Opentern](https://github.com/ahaan-shah/opentern) for
-`x86_64-linux` and `aarch64-linux`.
+`x86_64-linux` and `aarch64-linux`. Thanks to [weissmall](https://github.com/weissmall/opentern-flake/blob/main/flake.nix) for the original derivation.
 
 - `opentern` installs the official binaries from the latest stable GitHub release.
 - `opentern-unstable` builds from the pinned commit on upstream's `main` branch.
