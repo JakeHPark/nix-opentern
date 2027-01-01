@@ -1,7 +1,7 @@
 {
   "hashes": {
-    "aarch64-linux": "sha256-7BWtF0WElgACQZjuXfJ5DZ9Q03lHIANXFPw2UeCOa58=",
-    "x86_64-linux": "sha256-M5i7KOvpkANtLopS/k8ywHeTdb2+3XUtWbibnBuztv4="
+    "aarch64-linux": "sha256-/jGe1xGW+tWD8uOFhGD7iKxegxv8f14xO97z9NcAdOY=",
+    "x86_64-linux": "sha256-UMliKRbT4UClDa2up/i3zGZAMgcuwhSRsA6Kb+J/tgg="
   },
-  "tag": "v0.4.1"
+  "tag": "v0.4.2"
 }
